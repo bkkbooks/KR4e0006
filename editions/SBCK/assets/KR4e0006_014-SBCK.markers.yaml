@@ -148,6 +148,7 @@ markers:
   - {type: line-break, offset: 518, content: '', id: KR4e0006_SBCK_014-2b01}
   - {type: indent, offset: 518, content: 　　　, id: KR4e0006_SBCK_014-bkkind8}
   - {type: punctuation, offset: 525, content: (, id: KR4e0006_SBCK_014-bkkpn1}
+  - {type: voice, offset: 525, length: 5, name: note, id: n1}
   - {type: punctuation, offset: 530, content: ), id: KR4e0006_SBCK_014-bkkpn2}
   - {type: 'kr:newline', offset: 530, content: '
 
@@ -715,6 +716,7 @@ markers:
   - {type: line-break, offset: 3118, content: '', id: KR4e0006_SBCK_014-8b07}
   - {type: indent, offset: 3118, content: 　　　, id: KR4e0006_SBCK_014-bkkind21}
   - {type: punctuation, offset: 3120, content: (, id: KR4e0006_SBCK_014-bkkpn3}
+  - {type: voice, offset: 3120, length: 2, name: note, id: n2}
   - {type: punctuation, offset: 3122, content: ), id: KR4e0006_SBCK_014-bkkpn4}
   - {type: 'kr:newline', offset: 3122, content: '
 
@@ -1658,6 +1660,7 @@ markers:
   - {type: line-break, offset: 7367, content: '', id: KR4e0006_SBCK_014-19a06}
   - {type: indent, offset: 7367, content: 　　　, id: KR4e0006_SBCK_014-bkkind42}
   - {type: punctuation, offset: 7373, content: (, id: KR4e0006_SBCK_014-bkkpn5}
+  - {type: voice, offset: 7373, length: 2, name: note, id: n3}
   - {type: punctuation, offset: 7375, content: ), id: KR4e0006_SBCK_014-bkkpn6}
   - {type: 'kr:newline', offset: 7375, content: '
 
@@ -1693,6 +1696,7 @@ markers:
       ', id: KR4e0006_SBCK_014-bkkkrnewl409}
   - {type: line-break, offset: 7484, content: '', id: KR4e0006_SBCK_014-19b03}
   - {type: punctuation, offset: 7494, content: (, id: KR4e0006_SBCK_014-bkkpn7}
+  - {type: voice, offset: 7494, length: 4, name: note, id: n4}
   - {type: punctuation, offset: 7498, content: ), id: KR4e0006_SBCK_014-bkkpn8}
   - {type: 'kr:newline', offset: 7498, content: '
 
@@ -1844,4 +1848,4 @@ markers:
 
       ', id: KR4e0006_SBCK_014-bkkkrnewl446}
   back: []
-hash: sha256:35a4dbcac7c51e61190cfc6701facb3dbca615d85e035e00090b38fa3212260f
+hash: sha256:2488313accafa7a4f57bc52ea497379a14db241652b041186a642cc6e4bac51b
